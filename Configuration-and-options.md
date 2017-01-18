@@ -55,11 +55,11 @@ OpenIddict has multiple options you can set to customize for your requirements/n
   <td>		
     5 minutes		
     <br>		
-    1 hour		
+    30 minutes		
     <br>		
     20 minutes		
     <br>		
-    6 hours		
+    14 days
   </td>		
 </tr>		
 <tr>		
