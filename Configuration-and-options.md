@@ -55,7 +55,7 @@ OpenIddict has multiple options you can set to customize for your requirements/n
   <td>		
     5 minutes		
     <br>		
-    30 minutes		
+    1 hour		
     <br>		
     20 minutes		
     <br>		
